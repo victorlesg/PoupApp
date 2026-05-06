@@ -1,59 +1,75 @@
-# Poupapp
+# 💰 PoupApp
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.6.
+🔗 Acesse o projeto: https://victorlesg.github.io/PoupApp
 
-## Development server
+O **PoupApp** é uma aplicação web focada em **controle financeiro pessoal**, ajudando usuários a organizar seus gastos, entender para onde o dinheiro está indo e criar hábitos financeiros mais saudáveis.
 
-To start a local development server, run:
+---
+
+## 📌 Sobre o projeto
+
+Gerenciar dinheiro pode ser difícil no dia a dia. Pequenos gastos acumulam e, muitas vezes, não sabemos exatamente para onde o dinheiro foi.
+
+O **PoupApp** foi desenvolvido com o objetivo de resolver esse problema de forma **simples, visual e intuitiva**, permitindo que o usuário tenha mais controle sobre suas finanças.
+
+---
+
+## 🚀 Funcionalidades
+
+- 📊 Visualização de gastos
+- 💸 Controle de entradas e saídas
+- 📁 Organização por categorias
+- 📈 Acompanhamento financeiro
+- 📱 Interface simples e intuitiva
+- ⚡ Navegação rápida e responsiva
+
+---
+
+## 🧠 O que foi aprendido
+
+Durante o desenvolvimento deste projeto, foram praticados e aprimorados conhecimentos como:
+
+- Estruturação de aplicações front-end
+- Manipulação do DOM
+- Organização de código
+- Boas práticas de UI/UX
+- Responsividade
+- Lógica de programação aplicada a cenários reais
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+- ⚙️ HTML5
+- 🎨 CSS3
+- 💡 JavaScript
+- 🅰️ Angular (estrutura e organização do projeto)
+
+---
+
+## 📷 Preview do projeto
+
+![preview](https://via.placeholder.com/800x400.png?text=PoupApp+Preview)
+
+---
+
+## 🎯 Objetivo
+
+O principal objetivo do **PoupApp** é oferecer uma ferramenta simples para que qualquer pessoa consiga:
+
+- Entender seus hábitos financeiros  
+- Reduzir gastos desnecessários  
+- Melhorar o controle do dinheiro  
+
+---
+
+## 📦 Como executar o projeto
 
 ```bash
-ng serve
-```
+# Clone o repositório
+git clone https://github.com/victorlesg/PoupApp
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+# Acesse a pasta
+cd PoupApp
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+# Abra o index.html no navegador
